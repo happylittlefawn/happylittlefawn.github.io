@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Page</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: Georgia, serif;
+      background: light-dark(#eef3f4, #7D6B91);
+      color: light-dark(#7D6B91, #eef3f4);
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+    .playlist {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      height: 70vh;          /* change this to make the list taller or shorter */
+      overflow-y: auto;      /* this makes it scroll */
+      border-block: 5px solid light-dark(#eef3f4, #3B3247);
+    }
+    .song {
+      display: flex;
+      gap: 16px;
+      padding: 16px 4px;
+      border-bottom: 1px solid #8886;
+    }
+    .song img {
+      width: 88px;
+      height: 88px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: #8884;
+    }
+    .song h2 { font-size: 1.1rem; margin: 0 0 6px; }
+    .song p { margin: 0; line-height: 1.5; font-style: italic; }
+  </style>
+</head>
+<body>
+  <img src="MybeGIF.gif" alt="ily" style="max-width: 100%;">
+  <ul class="playlist" tabindex="0" aria-label="Songs">
+
+    <!-- One song. Copy from <li> to </li> to add another. -->
+    <li class="song">
+      <img src="Mitski.webp" alt="I Will">
+      <div>
+        <h2>I Will</h2>
+        <p>Stay with me, hold my hand <br>There's no need to be brave</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Mitski.webp" alt="First Love/Late Spring">
+      <div>
+        <h2>First Love/Late Spring</h2>
+        <p>胸がはち切れそうで <br>[my heart seems to burst]</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Prozac.webp" alt="Hey Dottore">
+      <div>
+        <h2>Hey Dottore</h2>
+        <p>E voglio cogliere un fiore <br>Voglio guardarlo finché non vedo più</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Songs.webp" alt="anything">
+      <div>
+        <h2>anything</h2>
+        <p>Weren't we the stars in Heaven? <br>Weren't we the salt in the sea?</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Radiohead.webp" alt="True Love Waits">
+      <div>
+        <h2>True Love Waits</h2>
+        <p>Just don't leave <br>Don't leave</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Songs.webp" alt="forwards beckon rebound">
+      <div>
+        <h2>forwards beckon rebound</h2>
+        <p>Pulling your face close, wanting the inmost <br>Show me I'm not afraid of you now</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Transatlanticism.webp" alt="Transatlanticism">
+      <div>
+        <h2>Transatlanticism</h2>
+        <p>I need you so much closer</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Songs.webp" alt="not a lot, just forever">
+      <div>
+        <h2>not a lot, just forever</h2>
+        <p>Intertwined, sewn together</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Lovetakesmiles.webp" alt="Love Takes Miles">
+      <div>
+        <h2>Love Takes Miles</h2>
+        <p>Lonely as hell, walking around <br>Without moving, I'm not here <br>Watching the moon, writing it down</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Mitski.webp" alt="Texas Reznikoff">
+      <div>
+        <h2>Texas Reznikoff</h2>
+        <p>But I've been anywhere and it's not what I want <br>I wanna be still with you</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Mitski.webp" alt="Francis Forever">
+      <div>
+        <h2>Francis Forever</h2>
+        <p>I don't think I could stand to be <br>Where you don't see me</p>
+      </div>
+    </li>
+
+    <li class="song">
+      <img src="Slowdive.webp" alt="Blue Skied an’ Clear">
+      <div>
+        <h2>Blue Skied an’ Clear</h2>
+        <p>You say life - And it sounds so good <br>You say love - And it sounds so sweet</p>
+      </div>
+    </li>
+
+  </ul>
+</body>
+</html>
